@@ -14,5 +14,7 @@ footer { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 1rem;
 .home { min-height: 100vh; display: grid; place-content: center; text-align: center; padding: 2rem; }
 .home h1 { margin: 0 0 1.5rem; line-height: 0; }
 /* The home page always wears the dark wood ground: the logo is drawn for it. */
-body.dark { --bg: #241711; --ink: #f2e3c2; --soft: #b79f82; --accent: #dcae78; --rule: #3d2a1e; color-scheme: dark; }
-.logo { display: block; width: min(88vw, 40rem); height: auto; margin: 0 auto; }
+body.dark { --bg: #241711; --ink: #f2e3c2; --soft: #b79f82; --accent: #dcae78; --rule: #3d2a1e; color-scheme: dark;
+  /* The game intro's smooth pool of light behind the wordmark. */
+  background: radial-gradient(ellipse 62% 60% at 50% 50%, #3a281c 0%, #2f2017 35%, #241711 100%) fixed #241711; }
+.logo { display: block; width: min(64vw, 27rem); height: auto; margin: 0 auto; }

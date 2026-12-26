@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batack: join a room · Before Coffee</title>
+<meta name="description" content="An invitation to a room in Batack, the card game you play with your friends.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'">
+<meta property="og:title" content="Batack: join my room">
+<meta property="og:description" content="You are invited to a game of Batack, the card game you play with your friends.">
+<meta property="og:image" content="https://beforecoffee.media/apple-touch-icon.png">
+<meta name="theme-color" content="#241711">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="join">
+<h1 id="t">You are invited to a game of Batack!</h1>
+<div id="room" hidden>
+<p class="meta" id="c"></p>
+<p class="code" id="code"></p>
+<p class="actions"><a class="button" id="o" hidden></a> <button class="button quiet" id="k" type="button"></button></p>
+<p id="h"></p>
+<p class="meta" id="n"></p>
+</div>
+<p id="e" hidden></p>
+<noscript><p>This page needs JavaScript to show the room code. The code is the part of the link after the # sign: in Batack, choose ONLINE, then JOIN ROOM, and enter it.</p></noscript>
+<footer>Before Coffee · <a href="/">beforecoffee.media</a> · <a href="/batack/privacy/">Privacy</a></footer>
+</main>
+<script src="join.js"></script>
+</body>
+</html>
